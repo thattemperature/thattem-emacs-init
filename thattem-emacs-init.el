@@ -577,6 +577,7 @@
   :custom
   (thattem-mode-line-nerd-height 1.25)
   :hook
+  (after-init-hook . thattem-mode-line-mode)
   (after-init-hook . thattem-window-actions-mode))
 
 
